@@ -1,1 +1,8 @@
-
+{
+  "latestVersion": "3.1.0",
+  "releaseNotes": "GitHub update checker, SHA-256 verified downloads, interrupted recording previews, lock-based session tracking, PIN-protected unlock notification, and improved fresh-install defaults.",
+  "zipUrl": "https://github.com/sitesparkca/chromebook-activity-tracker-releases-/raw/refs/heads/main/chromebook-activity-tracker-v3.1.0.zip",
+  "sha256": "da2ddd8a4af08fc44c5936f272a2f095e3b6befad12db046465294708c65e214",
+  "publishedAt": "2026-11-27",
+  "minimumChromeVersion": "110"
+}
