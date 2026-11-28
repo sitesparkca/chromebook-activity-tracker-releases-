@@ -1,8 +1,8 @@
 {
-  "latestVersion": "3.1.0",
-  "releaseNotes": "GitHub update checker, SHA-256 verified downloads, interrupted recording previews, lock-based session tracking, PIN-protected unlock notification, and improved fresh-install defaults.",
-  "zipUrl": "https://github.com/sitesparkca/chromebook-activity-tracker-releases-/raw/refs/heads/main/chromebook-activity-tracker-v3.1.0%20(1).zip",
-  "sha256": "da2ddd8a4af08fc44c5936f272a2f095e3b6befad12db046465294708c65e214",
-  "publishedAt": "2026-11-27",
+  "latestVersion": "3.1.1",
+  "releaseNotes": "Bugfix: the Software updates checker could keep showing a stale 'update available' result after the manifest was restored to the installed version. Every manifest check now uses a cache-busting request so GitHub's CDN can never answer with an old cached copy; a manual 'Check for updates' click always makes a fresh request regardless of the 1-hour automatic-check floor; and a failed check now keeps the last successful result on hand, clearly labelled as historical, instead of discarding it. No other functionality changed.",
+  "zipUrl": "https://github.com/sitesparkca/chromebook-activity-tracker-releases-/releases/download/v3.1.1/chromebook-activity-tracker-v3.1.1.zip",
+  "sha256": "5a7db28b60b308cb59320d92b2a6f17c5a22cb68d573208ffe34c7d80ec728b1",
+  "publishedAt": "2026-11-28",
   "minimumChromeVersion": "110"
 }
