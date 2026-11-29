@@ -1,8 +1,6 @@
 {
-  "latestVersion": "3.1.1",
-  "releaseNotes": "Fixed GitHub update detection, CDN caching, stale update status, and manual update checks.",
-  "zipUrl": "https://github.com/sitesparkca/chromebook-activity-tracker-releases-/raw/refs/heads/main/chromebook-activity-tracker-v3.1.1%20(1).zip",
-  "sha256": "5a7db28b60b308cb59320d92b2a6f17c5a22cb68d573208ffe34c7d80ec728b1",
-  "publishedAt": "2026-11-28",
-  "minimumChromeVersion": "110"
+  "latestVersion": "3.2.0",
+  "releaseNotes": "In-app updater with verified backups, PIN-protected installation, automatic rollback and post-reload verification. Chromebook lock tracking now starts a real session. Fixes an endless session-saving retry. Preserves the existing extension ID.",
+  "zipUrl": "https://github.com/sitesparkca/chromebook-activity-tracker-releases-/releases/download/v3.2.0/chromebook-activity-tracker-v3.2.0.zip",
+  "sha256": "984993b72815c4725f7a1840d1b6751e127d88aed8e2fbddbdc3bbec7109237a"
 }
